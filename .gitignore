@@ -11,7 +11,8 @@
 .mtj.tmp/
 
 # Package Files #
-*.jar
+bin
+bin/*
 *.war
 *.nar
 *.ear
